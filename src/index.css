@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", var(--font-sans);
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Force light mode body */
+body {
+  font-family: var(--font-sans);
+  background-color: #f1f5f9 !important;
+  color: #0f172a !important;
+}
+
+/* Custom Scrollbar styling for Light Mode */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(15, 23, 42, 0.15) !important;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(15, 23, 42, 0.3) !important;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Global light-theme force styles across cards and grids */
+.bg-\[\#0f172a\],
+.bg-slate-900,
+.bg-slate-950,
+.bg-slate-900\/40,
+.bg-slate-950\/40,
+.bg-slate-950\/20,
+.bg-white\/5,
+.bg-slate-800\/50,
+.bg-slate-800,
+.bg-white\/10,
+.bg-slate-900\/50 {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+}
+
+/* Text adjustments for strong legibility on white papers */
+.text-slate-100,
+.text-slate-200,
+.text-slate-300,
+.text-slate-350,
+.text-slate-400,
+.text-slate-450,
+.text-white,
+.text-slate-500 {
+  color: #1e293b !important;
+}
+
+/* Meta texts like stats subtitles */
+.text-slate-400, .text-slate-500, .text-slate-600 {
+  color: #475569 !important;
+}
+
+/* Strong headings */
+h1, h2, h3, h4, .text-white-heading {
+  color: #0f172a !important;
+  font-weight: 700 !important;
+}
+
+/* Headers background & dynamic shadow */
+#app-header-dynamic,
+header {
+  background-color: #ffffff !important;
+  border-bottom: 1px solid #cbd5e1 !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05),  0 2px 4px -2px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* Table light mode row overlays */
+.divide-white\/5 > *, .border-white\/5, .border-white\/10, .border-slate-800 {
+  border-color: #e2e8f0 !important;
+}
+
+/* Clean background for simulator terminal logs & elements */
+.bg-slate-950, .bg-black {
+  background-color: #f8fafc !important;
+  color: #0f172a !important;
+  border: 1px solid #cbd5e1 !important;
+}
+
+/* Active navigation indicators of forms */
+.border-emerald-500\/30 {
+  border-color: rgba(16, 185, 129, 0.4) !important;
+}
+
+/* Fix text for gradient labels */
+.text-transparent {
+  background-clip: unset !important;
+  -webkit-background-clip: unset !important;
+  color: #0f172a !important;
+}
+
+/* Inputs and select boxes overrides */
+input, select, textarea {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border: 1px solid #cbd5e1 !important;
+}
+
+input::placeholder {
+  color: #94a3b8 !important;
+}
+
+/* Active dashboard charts lines & ticks */
+rect.recharts-rectangle {
+  stroke: #e2e8f0 !important;
+}
+text.recharts-text {
+  fill: #475569 !important;
+}

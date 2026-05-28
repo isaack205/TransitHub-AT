@@ -1,0 +1,6 @@
+{
+  "name": "Transit Hub",
+  "description": "A complete transit, SACCO fleet, and route management ledger for regional transit networks with dynamic vehicle dispatch, bookings tracking, and payout settlements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
